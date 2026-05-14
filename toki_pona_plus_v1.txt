@@ -1,0 +1,65 @@
+Dokumentacja Języka Toki Pona Plus (TPP)
+1. System Czasów: Metoda Partykuł Bezpośrednich
+W TPP rezygnujemy z opisowych konstrukcji na rzecz trzech krótkich partykuł czasowych. Stawia się je bezpośrednio przed czasownikiem. Zastępują one partykułę li (w przypadku mi i sina) lub występują obok niej.
+
+pa (przeszłość / past): wskazuje na zdarzenie zakończone.
+
+ni (teraźniejszość / now): wskazuje na czynność dziejącą się w tej chwili.
+
+ka (przyszłość / kama): wskazuje na zdarzenie planowane.
+
+Precyzyjne określanie dni (Konstrukcja la):
+Dla zachowania logiki Toki Pony, precyzyjne ramy czasowe umieszczamy na początku zdania:
+
+tenpo wan pini la... – Wczoraj (jeden czas temu).
+
+tenpo ni la... – Dzisiaj.
+
+tenpo wan kama la... – Jutro (za jeden czas).
+
+tenpo tu pini la... – Przedwczoraj.
+
+2. Słownik 700 Rzeczowników (Podział Tematyczny)
+I. Technologia i Inżynieria (100)
+paki (komputer), linlu (sieć/internet), sili (bateria), meka (maszyna), wisio (ekran), tonsi (sygnał), lozi (logika), kipe (klawiatura), musa (myszka), bosu (głośnik), tele (telefon), kame (aparat), radi (radio), drona (dron), roto (silnik), papi (papier), printi (drukarka), laso (laser), kabo (kabel), pola (prąd), wafo (fala), data (dane), failo (plik), disi (dysk), ramo (RAM), prose (procesor), satel (satelita), roki (rakieta), botu (robot), saki (układ scalony), sensi (czujnik), tempe (termometr), multi (multimetr), solari (panel słoneczny), turbi (turbina), konta (licznik), vantu (wentylator), pomo (pompa), valvu (zawór), tanki (zbiornik), pipe (rura), fuso (bezpiecznik), resi (rezystor), kapa (kondensator), transi (tranzystor), diolo (dioda), ledo (LED), swisi (przełącznik), rele (przekaźnik), busi (szyna), plata (PCB), solde (lut), tinpa (cyna), asilo (stal), alu (aluminium), kope (miedź), liti (lit), silko (krzem), nepe (gaz), koro (rdzeń), frama (ramka), stili (obudowa), skru (śruba), nili (gwóźdź), mela (metal), plasti (plastik), glasa (szkło), kera (ceramika), rubi (guma), fiwa (włókno), karbo (węgiel), petro (paliwo), gaso (gaz), oilo (olej), hydra (wodór), oksi (tlen), nitro (azot), heli (hel), uran (uran), pluto (pluton), atom (atom), mole (molekuła), elek (elektron), proto (proton), neutro (neutron), kwaka (kwark), gravi (grawitacja), magne (magnes), opti (optyka), lensu (soczewka), micro (mikroskop), teleko (teleskop), labo (laboratorium), testo (test), error (błąd), bugi (bug), virus (wirus), kodwa (kod), softa (software), harda (hardware).
+
+II. Środowisko i Dom (100)
+tomo (dom), kuse (kuchnia), sapa (sypialnia), bano (łazienka), gardu (ogród), muro (ściana), falu (podłoga), selo (sufit), windo (okno), dora (drzwi), stera (schody), roofo (dach), balco (balkon), furni (mebel), teba (stół), sela (krzesło), sofa (kanapa), bedu (łóżko), lampo (lampa), firi (lodówka), oven (piekarnik), waso (pralka), sinku (zlew), toila (toaleta), kloka (zegar), miru (lustro), kura (zasłona), tapi (dywan), pilo (poduszka), blanka (koc), tawola (ręcznik), sopu (mydło), brusa (szczotka), pasta (pasta), pepa (papier t.), binu (kosz), keyo (klucz), loko (zamek), boxi (pudełko), bago (torba), pusi (wózek), wilu (koło), bike (rower), moto (motocykl), auto (samochód), busu (autobus), train (pociąg), plana (samolot), botu (łódź), sipu (statek), portu (port), stasi (stacja), garas (garaż), rodo (droga), strita (ulica), bridge (most), tuna (tunel), parki (park), city (miasto), vilas (wieś), farm (farma), field (pole), forest (las), mounta (góra), valey (dolina), river (rzeka), laku (jezioro), osean (ocean), beasi (plaża), deser (pustynia), jungla (dżungla), cavu (jaskinia), isla (wyspa), cont (kontynent), plan (planeta), stara (gwiazda), muna (księżyc), sun (słońce), sky (niebo), clou (chmura), rain (deszcz), snow (śnieg), wind (wiatr), storm (burza), light (piorun), earth (ziemia), dust (kurz), mud (błoto), rock (skała), sand (piasek), gold (złoto), silv (srebro), iron (żelazo), diam (diament), crys (kryształ), mine (kopalnia), towe (wieża), wall (mur), cast (zamek).
+
+III. Biologia i Jedzenie (100)
+moku (jedzenie), fruta (owoc), veget (warzywo), bread (chleb), pasta (makaron), rice (ryż), meat (mięso), fish (ryba), egg (jajko), milk (mleko), cheese (ser), sugar (cukier), salt (sól), spice (przyprawa), oil (olej), soup (zupa), salad (sałatka), cake (ciasto), candy (cukierek), choko (czekolada), tea (herbata), kafe (kawa), juce (sok), wine (wino), beer (piwo), water (woda), apple (jabłko), banan (banan), orang (pomarańcza), lemon (cytryna), berry (jagoda), nut (orzech), tomato (pomidor), potato (ziemniak), onion (cebula), garli (czosnek), corn (kukurydza), bean (fasola), mushroom (grzyb), leaf (liść), root (korzeń), seed (nasiono), flowe (kwiatek), tree (drzewo), grass (trawa), bush (krzak), animal (zwierzę), mammal (ssak), bird (ptak), reptil (gad), insect (owad), spider (pająk), ant (mrówka), bee (pszczoła), fly (mucha), worm (robak), snake (wąż), frog (żaba), turtle (żółw), shark (rekin), whale (wieloryb), dolphin (delfin), lion (lew), tiger (tygrys), bear (niedźwiedź), wolf (wilk), fox (lis), dog (pies), cat (kot), horse (koń), cow (krowa), pig (świnia), sheep (owca), chicken (kurczak), mouse (mysz), monkey (małpa), eleph (słoń), giraf (żyrafa), camel (wielbłąd), deer (jeleń), rabbit (królik), body (ciało), head (głowa), face (twarz), eye (oko), ear (ucho), nose (nos), mouth (usta), tooth (ząb), tongu (język), hair (włosy), neck (szyja), arm (ramię), hand (ręka), finger (palec), leg (noga), foot (stopa), heart (serce), lung (płuco), stoma (żołądek), brain (mózg), bone (kość), blood (krew), skin (skóra), muscl (mięsień).
+
+IV. Społeczeństwo, Praca i Abstrakcja (100)
+jan (człowiek), mani (pieniądze), fami (rodzina), mama (rodzic), papa (ojciec), mina (matka), sonu (syn), dota (córka), frat (brat), soro (siostra), baba (dziecko), group (grupa), team (zespół), friend (przyjaciel), enemy (wróg), king (szef), pres (prezydent), law (prawo), court (sąd), polic (policja), army (armia), war (wojna), peace (pokój), flag (flaga), money (waluta), bank (bank), shop (sklep), marke (rynek), price (cena), tax (podatek), job (praca), office (biuro), facto (fabryka), school (szkoła), univer (uniwersytet), book (książka), pen (długopis), paper (kartka), news (newsy), radio (stacja), tv (telewizja), movie (film), music (muzyka), song (piosenka), art (sztuka), paint (obraz), photo (zdjęcie), game (gra), sport (sport), ball (piłka), party (impreza), dance (taniec), love (miłość), hate (nienawiść), fear (strach), hope (nadzieja), dream (marzenie), idea (pomysł), mind (umysł), soul (dusza), god (bóg), relig (religia), church (kościół), temple (świątynia), time (czas), year (rok), month (miesiąc), week (tydzień), day (dzień), hour (godzina), minut (minuta), secon (sekunda), past (przeszłość), now (teraz), futur (przyszłość), hist (historia), math (matematyka), number (liczba), geomet (geometria), physi (fizyka), chem (chemia), biolo (biologia), psych (psychologia), philos (filozofia), lang (język), word (słowo), text (tekst), letter (litera), sign (znak), map (mapa), globe (globus), space (kosmos), world (świat), univer (wszechświat), life (życie), death (śmierć), birth (urodziny), health (zdrowie), sick (choroba), med (lek), docto (lekarz), nurse (pielęgniarka), hospi (szpital).
+
+V. Dziedziny Specjalistyczne (300 - Wybór)
+Ubrania: klosi, shirt, pant, dress, shoe, hat, glov, belt, watch, glasa.
+
+Narzędzia: hamer, skru, saw, drill, knife, spoon, fork, plate, cup.
+
+Materiały: wood, wool, cott, silk, leath, ink, paint, wax.
+
+Pogoda/Geometria: fog, ice, heat, cold, humid, point, line, circl, squar, tri, cube, angle.
+
+Zapożyczenia techniczne: nasm, vector, ams, kali, linux, kernel.
+
+3. Przykład Zastosowania (Narracja i Składnia)
+Polski: „Wczoraj napisałem kod, dzisiaj go testuję, a jutro wydam program.”
+
+Analiza składniowa TPP:
+
+Wczoraj: tenpo wan pini la
+
+Napisałem: mi pa sitelen e kodwa (użycie partykuły pa)
+
+Dzisiaj: tenpo ni la
+
+Testuję: mi ni testo e ona (użycie partykuły ni)
+
+Jutro: tenpo wan kama la
+
+Wydam: mi ka pana e ilo (użycie partykuły ka)
+
+Pełne brzmienie w TPP:
+
+tenpo wan pini la mi pa sitelen e kodwa. tenpo ni la mi ni testo e ona. tenpo wan kama la mi ka pana e ilo.
